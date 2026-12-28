@@ -1,0 +1,740 @@
+[
+    {
+        "id":  "the-hobbit",
+        "title":  "Hobbit",
+        "author":  "J. R. R. Tolkien",
+        "year":  1937,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "macera",
+                     "klasik"
+                 ],
+        "description":  "Bilbo Baggins\u0027in sakin yaşamı, Gandalf ve cücelerle çıktığı beklenmedik bir yolculukla değişir.",
+        "rating":  4.28,
+        "ratingCount":  245000,
+        "isbn":  "9780547928227",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+        "addedAt":  "1937-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "lord-of-rings",
+        "title":  "Yüzüklerin Efendisi: Yüzük Kardeşliği",
+        "author":  "J. R. R. Tolkien",
+        "year":  1954,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "macera",
+                     "epik"
+                 ],
+        "description":  "Orta Dünya\u0027nın kaderini belirleyecek yüzüğü yok etmek için küçük bir yol arkadaşlığı kurulur.",
+        "rating":  4.39,
+        "ratingCount":  510000,
+        "isbn":  "9780544003415",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780544003415-L.jpg",
+        "addedAt":  "1954-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "harry-potter",
+        "title":  "Harry Potter ve Felsefe Taşı",
+        "author":  "J. K. Rowling",
+        "year":  1997,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "macera",
+                     "büyü"
+                 ],
+        "description":  "Harry, Hogwarts\u0027taki ilk yılında büyülü bir dünyanın sırlarını ve kendi geçmişini keşfeder.",
+        "rating":  4.47,
+        "ratingCount":  920000,
+        "isbn":  "9780590353427",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg",
+        "addedAt":  "1997-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "mistborn",
+        "title":  "Son İmparatorluk",
+        "author":  "Brandon Sanderson",
+        "year":  2006,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "macera",
+                     "büyü"
+                 ],
+        "description":  "Küllerin yağdığı bir dünyada genç Vin, baskıcı bir imparatorluğu devirecek ekibe katılır.",
+        "rating":  4.45,
+        "ratingCount":  184000,
+        "isbn":  "9780765311788",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780765311788-L.jpg",
+        "addedAt":  "2006-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "name-of-wind",
+        "title":  "Rüzgârın Adı",
+        "author":  "Patrick Rothfuss",
+        "year":  2007,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "macera",
+                     "büyü"
+                 ],
+        "description":  "Efsanevi müzisyen ve büyücü Kvothe, hayatının hikâyesini kendi ağzından anlatır.",
+        "rating":  4.52,
+        "ratingCount":  248000,
+        "isbn":  "9780756404741",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780756404741-L.jpg",
+        "addedAt":  "2007-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "earthsea",
+        "title":  "Yerdeniz Büyücüsü",
+        "author":  "Ursula K. Le Guin",
+        "year":  1968,
+        "category":  "Fantastik",
+        "tags":  [
+                     "fantastik",
+                     "büyü",
+                     "klasik"
+                 ],
+        "description":  "Genç Ged\u0027in güç, sorumluluk ve gölgeyle yüzleştiği şiirsel bir büyüme yolculuğu.",
+        "rating":  4.07,
+        "ratingCount":  96000,
+        "isbn":  "9780547722023",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780547722023-L.jpg",
+        "addedAt":  "1968-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "dune",
+        "title":  "Dune",
+        "author":  "Frank Herbert",
+        "year":  1965,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "epik",
+                     "politika"
+                 ],
+        "description":  "Paul Atreides, çöl gezegeni Arrakis\u0027te iktidar mücadelelerinin ve kadim kehanetlerin ortasında kalır.",
+        "rating":  4.27,
+        "ratingCount":  640000,
+        "isbn":  "9780441172719",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+        "addedAt":  "1965-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "foundation",
+        "title":  "Vakıf",
+        "author":  "Isaac Asimov",
+        "year":  1951,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "klasik",
+                     "uzay"
+                 ],
+        "description":  "Hari Seldon\u0027ın öngördüğü karanlık çağı kısaltmak için bilim insanları yeni bir vakıf kurar.",
+        "rating":  4.17,
+        "ratingCount":  210000,
+        "isbn":  "9780553293357",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780553293357-L.jpg",
+        "addedAt":  "1951-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "fahrenheit-451",
+        "title":  "Fahrenheit 451",
+        "author":  "Ray Bradbury",
+        "year":  1953,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "distopya",
+                     "klasik"
+                 ],
+        "description":  "Kitapların yasaklandığı bir gelecekte itfaiyeci Montag, yakmakla görevli olduğu eserleri sorgular.",
+        "rating":  4.12,
+        "ratingCount":  295000,
+        "isbn":  "9781451673319",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9781451673319-L.jpg",
+        "addedAt":  "1953-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "1984",
+        "title":  "1984",
+        "author":  "George Orwell",
+        "year":  1949,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "distopya",
+                     "klasik"
+                 ],
+        "description":  "Winston Smith, her düşüncenin izlendiği totaliter bir düzende gerçeğin izini sürer.",
+        "rating":  4.19,
+        "ratingCount":  680000,
+        "isbn":  "9780451524935",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+        "addedAt":  "1949-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "handmaids-tale",
+        "title":  "Damızlık Kızın Öyküsü",
+        "author":  "Margaret Atwood",
+        "year":  1985,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "distopya",
+                     "dram"
+                 ],
+        "description":  "Offred, kadınların haklarının ellerinden alındığı Gilead\u0027da hayatta kalmaya çalışır.",
+        "rating":  4.14,
+        "ratingCount":  376000,
+        "isbn":  "9780385490818",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780385490818-L.jpg",
+        "addedAt":  "1985-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "martian",
+        "title":  "Marslı",
+        "author":  "Andy Weir",
+        "year":  2011,
+        "category":  "Bilim Kurgu",
+        "tags":  [
+                     "bilim kurgu",
+                     "macera",
+                     "uzay"
+                 ],
+        "description":  "Mars\u0027ta tek başına kalan astronot Mark Watney, eve dönmek için bilimi ve mizahı kullanır.",
+        "rating":  4.41,
+        "ratingCount":  482000,
+        "isbn":  "9780553418026",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780553418026-L.jpg",
+        "addedAt":  "2011-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "murder-orient",
+        "title":  "Doğu Ekspresinde Cinayet",
+        "author":  "Agatha Christie",
+        "year":  1934,
+        "category":  "Polisiye",
+        "tags":  [
+                     "polisiye",
+                     "gizem",
+                     "klasik"
+                 ],
+        "description":  "Hercule Poirot, lüks trende işlenen cinayetin birbirinden şüpheli yolcularını sorgular.",
+        "rating":  4.2,
+        "ratingCount":  318000,
+        "isbn":  "9780062693662",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780062693662-L.jpg",
+        "addedAt":  "1934-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "big-sleep",
+        "title":  "Büyük Uyku",
+        "author":  "Raymond Chandler",
+        "year":  1939,
+        "category":  "Polisiye",
+        "tags":  [
+                     "polisiye",
+                     "noir",
+                     "klasik"
+                 ],
+        "description":  "Özel dedektif Philip Marlowe, Los Angeles\u0027ın karanlık sokaklarında karmaşık bir aile sırrını araştırır.",
+        "rating":  4.02,
+        "ratingCount":  76000,
+        "isbn":  "9780394758282",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780394758282-L.jpg",
+        "addedAt":  "1939-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "girl-dragon-tattoo",
+        "title":  "Ejderha Dövmeli Kız",
+        "author":  "Stieg Larsson",
+        "year":  2005,
+        "category":  "Polisiye",
+        "tags":  [
+                     "polisiye",
+                     "gerilim",
+                     "gizem"
+                 ],
+        "description":  "Gazeteci Mikael Blomkvist ve hacker Lisbeth Salander, yıllardır çözülemeyen bir kayboluşu araştırır.",
+        "rating":  4.15,
+        "ratingCount":  410000,
+        "isbn":  "9780307454546",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780307454546-L.jpg",
+        "addedAt":  "2005-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "silent-patient",
+        "title":  "Sessiz Hasta",
+        "author":  "Alex Michaelides",
+        "year":  2019,
+        "category":  "Polisiye",
+        "tags":  [
+                     "polisiye",
+                     "gerilim",
+                     "psikoloji"
+                 ],
+        "description":  "Eşini vurduktan sonra susan Alicia\u0027nın sessizliğini çözmeye çalışan terapistin hikâyesi.",
+        "rating":  4.18,
+        "ratingCount":  735000,
+        "isbn":  "9781250301697",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+        "addedAt":  "2019-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "hound-baskervilles",
+        "title":  "Baskerville\u0027lerin Köpeği",
+        "author":  "Arthur Conan Doyle",
+        "year":  1902,
+        "category":  "Polisiye",
+        "tags":  [
+                     "polisiye",
+                     "gizem",
+                     "klasik"
+                 ],
+        "description":  "Sherlock Holmes ve Dr. Watson, sisli fundalıklarda bir ailenin lanetini araştırır.",
+        "rating":  4.12,
+        "ratingCount":  142000,
+        "isbn":  "9780141034322",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780141034322-L.jpg",
+        "addedAt":  "1902-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "shining",
+        "title":  "Medyum",
+        "author":  "Stephen King",
+        "year":  1977,
+        "category":  "Korku",
+        "tags":  [
+                     "korku",
+                     "psikoloji",
+                     "gerilim"
+                 ],
+        "description":  "Overlook Oteli\u0027nde kış bekçiliği yapan Jack Torrance ve ailesi, otelin karanlık geçmişiyle yüzleşir.",
+        "rating":  4.24,
+        "ratingCount":  475000,
+        "isbn":  "9780307743657",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780307743657-L.jpg",
+        "addedAt":  "1977-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "frankenstein",
+        "title":  "Frankenstein",
+        "author":  "Mary Shelley",
+        "year":  1818,
+        "category":  "Korku",
+        "tags":  [
+                     "korku",
+                     "bilim kurgu",
+                     "klasik"
+                 ],
+        "description":  "Victor Frankenstein\u0027ın yarattığı canlı, bilim, yalnızlık ve insanlık üzerine ürpertici sorular doğurur.",
+        "rating":  3.86,
+        "ratingCount":  198000,
+        "isbn":  "9780486282114",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780486282114-L.jpg",
+        "addedAt":  "1818-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "dracula",
+        "title":  "Drakula",
+        "author":  "Bram Stoker",
+        "year":  1897,
+        "category":  "Korku",
+        "tags":  [
+                     "korku",
+                     "gotik",
+                     "klasik"
+                 ],
+        "description":  "Jonathan Harker\u0027ın Transilvanya yolculuğu, vampir Kont Drakula\u0027nın İngiltere\u0027ye uzanan planını açığa çıkarır.",
+        "rating":  3.99,
+        "ratingCount":  225000,
+        "isbn":  "9780486411095",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780486411095-L.jpg",
+        "addedAt":  "1897-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "haunting-hill-house",
+        "title":  "Tepedeki Ev",
+        "author":  "Shirley Jackson",
+        "year":  1959,
+        "category":  "Korku",
+        "tags":  [
+                     "korku",
+                     "gotik",
+                     "psikoloji"
+                 ],
+        "description":  "Hill House\u0027da araştırma yapan dört kişinin gerçeklik algısı, evin tekinsizliğiyle çözülür.",
+        "rating":  3.84,
+        "ratingCount":  94000,
+        "isbn":  "9780143039983",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780143039983-L.jpg",
+        "addedAt":  "1959-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "mexican-gothic",
+        "title":  "Meksika Gotik",
+        "author":  "Silvia Moreno-Garcia",
+        "year":  2020,
+        "category":  "Korku",
+        "tags":  [
+                     "korku",
+                     "gotik",
+                     "gizem"
+                 ],
+        "description":  "Noemí, kuzenini ziyaret ettiği izole malikanede karanlık bir aile sırrına yaklaşır.",
+        "rating":  3.78,
+        "ratingCount":  88000,
+        "isbn":  "9780525620785",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780525620785-L.jpg",
+        "addedAt":  "2020-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "pride-prejudice",
+        "title":  "Gurur ve Önyargı",
+        "author":  "Jane Austen",
+        "year":  1813,
+        "category":  "Romantik",
+        "tags":  [
+                     "romantik",
+                     "klasik",
+                     "aile"
+                 ],
+        "description":  "Elizabeth Bennet ve Fitzwilliam Darcy, ilk izlenimlerin ötesine geçmeyi öğrenir.",
+        "rating":  4.28,
+        "ratingCount":  590000,
+        "isbn":  "9780141439518",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+        "addedAt":  "1813-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "jane-eyre",
+        "title":  "Jane Eyre",
+        "author":  "Charlotte Brontë",
+        "year":  1847,
+        "category":  "Romantik",
+        "tags":  [
+                     "romantik",
+                     "gotik",
+                     "klasik"
+                 ],
+        "description":  "Jane, bağımsızlığını korurken Thornfield Hall\u0027daki sırlarla ve Mr. Rochester\u0027a duyduğu aşkla karşılaşır.",
+        "rating":  4.14,
+        "ratingCount":  340000,
+        "isbn":  "9780141441146",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg",
+        "addedAt":  "1847-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "outlander",
+        "title":  "Yabancı",
+        "author":  "Diana Gabaldon",
+        "year":  1991,
+        "category":  "Romantik",
+        "tags":  [
+                     "romantik",
+                     "tarih",
+                     "macera"
+                 ],
+        "description":  "Claire Randall, 18. yüzyıl İskoçya\u0027sına taşınan zamanda iki hayat arasında kalır.",
+        "rating":  4.25,
+        "ratingCount":  268000,
+        "isbn":  "9780440212560",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780440212560-L.jpg",
+        "addedAt":  "1991-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "red-white-royal-blue",
+        "title":  "Kırmızı, Beyaz ve Kraliyet Mavisi",
+        "author":  "Casey McQuiston",
+        "year":  2019,
+        "category":  "Romantik",
+        "tags":  [
+                     "romantik",
+                     "mizah",
+                     "çağdaş"
+                 ],
+        "description":  "Amerikan başkanının oğlu Alex ile İngiliz prensi Henry\u0027nin rekabeti beklenmedik bir yakınlığa dönüşür.",
+        "rating":  4.12,
+        "ratingCount":  226000,
+        "isbn":  "9781250316776",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9781250316776-L.jpg",
+        "addedAt":  "2019-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "seven-husbands",
+        "title":  "Evelyn Hugo\u0027nun Yedi Kocası",
+        "author":  "Taylor Jenkins Reid",
+        "year":  2017,
+        "category":  "Romantik",
+        "tags":  [
+                     "romantik",
+                     "dram",
+                     "ün"
+                 ],
+        "description":  "Yaşlanan Hollywood yıldızı Evelyn Hugo, sansasyonel hayatının gerçeklerini genç bir gazeteciye anlatır.",
+        "rating":  4.36,
+        "ratingCount":  550000,
+        "isbn":  "9781501161933",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9781501161933-L.jpg",
+        "addedAt":  "2017-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "three-musketeers",
+        "title":  "Üç Silahşorlar",
+        "author":  "Alexandre Dumas",
+        "year":  1844,
+        "category":  "Macera",
+        "tags":  [
+                     "macera",
+                     "tarih",
+                     "klasik"
+                 ],
+        "description":  "D\u0027Artagnan ve üç silahşor, Fransa\u0027da dostluk ve cesaretle tehlikeli entrikalara karşı durur.",
+        "rating":  4.1,
+        "ratingCount":  174000,
+        "isbn":  "9780140449266",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg",
+        "addedAt":  "1844-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "treasure-island",
+        "title":  "Define Adası",
+        "author":  "Robert Louis Stevenson",
+        "year":  1883,
+        "category":  "Macera",
+        "tags":  [
+                     "macera",
+                     "korsan",
+                     "klasik"
+                 ],
+        "description":  "Jim Hawkins, efsanevi define haritasının peşinde tehlikeli bir deniz yolculuğuna çıkar.",
+        "rating":  3.83,
+        "ratingCount":  155000,
+        "isbn":  "9780141321004",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780141321004-L.jpg",
+        "addedAt":  "1883-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "life-of-pi",
+        "title":  "Pi\u0027nin Yaşamı",
+        "author":  "Yann Martel",
+        "year":  2001,
+        "category":  "Macera",
+        "tags":  [
+                     "macera",
+                     "dram",
+                     "felsefe"
+                 ],
+        "description":  "Pasifik\u0027te filikada bir Bengal kaplanıyla mahsur kalan Pi\u0027nin hayatta kalma öyküsü.",
+        "rating":  3.94,
+        "ratingCount":  310000,
+        "isbn":  "9780156027328",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780156027328-L.jpg",
+        "addedAt":  "2001-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "into-wild",
+        "title":  "Yabana Doğru",
+        "author":  "Jon Krakauer",
+        "year":  1996,
+        "category":  "Macera",
+        "tags":  [
+                     "macera",
+                     "biyografi",
+                     "doğa"
+                 ],
+        "description":  "Christopher McCandless\u0027ın Alaska\u0027nın vahşi doğasına uzanan gerçek yolculuğunu anlatır.",
+        "rating":  3.97,
+        "ratingCount":  250000,
+        "isbn":  "9780385486804",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780385486804-L.jpg",
+        "addedAt":  "1996-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "name-rose",
+        "title":  "Gülün Adı",
+        "author":  "Umberto Eco",
+        "year":  1980,
+        "category":  "Tarih",
+        "tags":  [
+                     "tarih",
+                     "polisiye",
+                     "klasik"
+                 ],
+        "description":  "Orta Çağ manastırındaki gizemli ölümleri keşiş William ve çırağı Adso araştırır.",
+        "rating":  4.11,
+        "ratingCount":  190000,
+        "isbn":  "9780156001311",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780156001311-L.jpg",
+        "addedAt":  "1980-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "book-thief",
+        "title":  "Kitap Hırsızı",
+        "author":  "Markus Zusak",
+        "year":  2005,
+        "category":  "Tarih",
+        "tags":  [
+                     "tarih",
+                     "dram",
+                     "savaş"
+                 ],
+        "description":  "Nazi Almanyası\u0027nda genç Liesel, kitapların ve kelimelerin gücünü keşfeder.",
+        "rating":  4.37,
+        "ratingCount":  670000,
+        "isbn":  "9780375842207",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780375842207-L.jpg",
+        "addedAt":  "2005-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "pillars-earth",
+        "title":  "Yeryüzü Sütunları",
+        "author":  "Ken Follett",
+        "year":  1989,
+        "category":  "Tarih",
+        "tags":  [
+                     "tarih",
+                     "dram",
+                     "epik"
+                 ],
+        "description":  "12. yüzyıl İngiltere\u0027sinde bir katedralin inşası, kuşaklar boyunca süren mücadelelere sahne olur.",
+        "rating":  4.3,
+        "ratingCount":  215000,
+        "isbn":  "9780451166890",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780451166890-L.jpg",
+        "addedAt":  "1989-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "educated",
+        "title":  "Educated: Kendine Ait Bir Eğitim",
+        "author":  "Tara Westover",
+        "year":  2018,
+        "category":  "Psikoloji",
+        "tags":  [
+                     "psikoloji",
+                     "biyografi",
+                     "aile"
+                 ],
+        "description":  "Dağlarda büyüyen Tara\u0027nın, kendi çabasıyla eğitime ve yeni bir yaşama ulaşma hikâyesi.",
+        "rating":  4.47,
+        "ratingCount":  480000,
+        "isbn":  "9780399590504",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg",
+        "addedAt":  "2018-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "man-search-meaning",
+        "title":  "İnsanın Anlam Arayışı",
+        "author":  "Viktor E. Frankl",
+        "year":  1946,
+        "category":  "Psikoloji",
+        "tags":  [
+                     "psikoloji",
+                     "felsefe",
+                     "biyografi"
+                 ],
+        "description":  "Psikiyatrist Frankl, toplama kampı deneyiminden yola çıkarak anlamın hayatta kalmadaki rolünü inceler.",
+        "rating":  4.37,
+        "ratingCount":  515000,
+        "isbn":  "9780807014271",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780807014271-L.jpg",
+        "addedAt":  "1946-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "thinking-fast",
+        "title":  "Hızlı ve Yavaş Düşünme",
+        "author":  "Daniel Kahneman",
+        "year":  2011,
+        "category":  "Psikoloji",
+        "tags":  [
+                     "psikoloji",
+                     "bilim",
+                     "davranış"
+                 ],
+        "description":  "Nobel ödüllü psikolog, kararlarımızı şekillendiren hızlı ve yavaş düşünme sistemlerini açıklar.",
+        "rating":  4.17,
+        "ratingCount":  330000,
+        "isbn":  "9780374533557",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg",
+        "addedAt":  "2011-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "atomic-habits",
+        "title":  "Atomik Alışkanlıklar",
+        "author":  "James Clear",
+        "year":  2018,
+        "category":  "Kişisel Gelişim",
+        "tags":  [
+                     "kişisel gelişim",
+                     "alışkanlık",
+                     "psikoloji"
+                 ],
+        "description":  "Küçük ve sürdürülebilir davranış değişiklikleriyle kalıcı alışkanlıklar oluşturmanın yöntemleri.",
+        "rating":  4.35,
+        "ratingCount":  720000,
+        "isbn":  "9780735211292",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+        "addedAt":  "2018-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "mans-search",
+        "title":  "İknanın Psikolojisi",
+        "author":  "Robert B. Cialdini",
+        "year":  1984,
+        "category":  "Kişisel Gelişim",
+        "tags":  [
+                     "kişisel gelişim",
+                     "psikoloji",
+                     "iletişim"
+                 ],
+        "description":  "Cialdini, ikna ilkelerini ve bu ilkelerin günlük kararlardaki etkisini araştırır.",
+        "rating":  4.21,
+        "ratingCount":  225000,
+        "isbn":  "9780061241895",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780061241895-L.jpg",
+        "addedAt":  "1984-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "little-prince",
+        "title":  "Küçük Prens",
+        "author":  "Antoine de Saint-Exupéry",
+        "year":  1943,
+        "category":  "Dram",
+        "tags":  [
+                     "dram",
+                     "klasik",
+                     "felsefe"
+                 ],
+        "description":  "Bir pilotun çölde karşılaştığı Küçük Prens, sevgi ve sorumluluk üzerine unutulmaz sorular sorar.",
+        "rating":  4.32,
+        "ratingCount":  900000,
+        "isbn":  "9780156012195",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
+        "addedAt":  "1943-01-01T00:00:00.0000000Z"
+    },
+    {
+        "id":  "kite-runner",
+        "title":  "Uçurtma Avcısı",
+        "author":  "Khaled Hosseini",
+        "year":  2003,
+        "category":  "Dram",
+        "tags":  [
+                     "dram",
+                     "aile",
+                     "tarih"
+                 ],
+        "description":  "Emir, çocukluk dostuna karşı işlediği ihanetin yüküyle yüzleşmek için Afganistan\u0027a döner.",
+        "rating":  4.34,
+        "ratingCount":  610000,
+        "isbn":  "9781594631931",
+        "cover":  "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg",
+        "addedAt":  "2003-01-01T00:00:00.0000000Z"
+    }
+]
